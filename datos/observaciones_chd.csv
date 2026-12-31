@@ -4673,3 +4673,9 @@ epoch,fecha_hora_utc,fecha_hora_local,estacion,codigo_chd,variable,valor,unidad,
 1798738800,2026-12-31 17:40:00,2026-12-31T18:40:00+01:00,moralesdelrey,2082,precipitacion_ano_hidrologico,139.9,mm,ok,CHD_estado_pluviometros
 1798738800,2026-12-31 17:40:00,2026-12-31T18:40:00+01:00,moralesdelrey,2082,precipitacion_hora_en_curso,0,mm,ok,CHD_estado_pluviometros
 1798738800,2026-12-31 17:40:00,2026-12-31T18:40:00+01:00,moralesdelrey,2082,temperatura_instantanea,4.2,°C,ok,CHD_estado_pluviometros
+1798758600,2026-12-31 23:10:00,2027-01-01T00:10:00+01:00,castrocalbon,PL-9,precipitacion_ano_hidrologico,157.4,mm,ok,CHD_estado_pluviometros
+1798758600,2026-12-31 23:10:00,2027-01-01T00:10:00+01:00,castrocalbon,PL-9,precipitacion_hora_en_curso,0,mm,ok,CHD_estado_pluviometros
+1798758600,2026-12-31 23:10:00,2027-01-01T00:10:00+01:00,castrocalbon,PL-9,temperatura_instantanea,0.5,°C,ok,CHD_estado_pluviometros
+1798758600,2026-12-31 23:10:00,2027-01-01T00:10:00+01:00,moralesdelrey,2082,precipitacion_ano_hidrologico,139.9,mm,ok,CHD_estado_pluviometros
+1798758600,2026-12-31 23:10:00,2027-01-01T00:10:00+01:00,moralesdelrey,2082,precipitacion_hora_en_curso,0,mm,ok,CHD_estado_pluviometros
+1798758600,2026-12-31 23:10:00,2027-01-01T00:10:00+01:00,moralesdelrey,2082,temperatura_instantanea,2,°C,ok,CHD_estado_pluviometros
